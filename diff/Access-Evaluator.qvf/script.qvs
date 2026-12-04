@@ -1039,7 +1039,7 @@ SUB get_app_shares
               [type] AS AppShareType,
               If([type]='group',ApplyMap('Map_GroupID_GroupName',assigneeId),Null()) AS AppShareGroupName,
               If([type]='group',assigneeId) AS AppShareGroupID,
-              [assigneeId] AS AppShareAssigneeID,
+              If([type]='user',[assigneeId]) AS AppShareAssigneeID,
               [spaceId] AS AppShareSpaceID,
               Capitalize([spaceType]) AS AppShareSpaceType,
     //           [tenantId],
