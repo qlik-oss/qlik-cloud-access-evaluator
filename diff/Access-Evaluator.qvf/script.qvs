@@ -1308,7 +1308,7 @@ SET vStartMsg=;
 SET vComp=;
 
 SET vAppName		= 'Access Evaluator';
-SET vAppVersion		= '2.1.2';
+SET vAppVersion		= '2.2.0';
 LET vComp 			= ComputerName(); 
 LET vEngineVer 		= PurgeChar(EngineVersion(),Chr(39)); 
 LET vStartMsg 		= 'Reloading $(vAppName) $(vAppVersion) from $(vComp) running QIX Engine version $(vEngineVer)';
