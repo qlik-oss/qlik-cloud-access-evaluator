@@ -3,7 +3,7 @@
   "qThumbnail": {
     "qUrl": "/api/v1/apps/<appId>/media/files/Icon_Security_grey.png"
   },
-  "description": "The Access Evaluator is a comprehensive dashboard to analyze user roles, access, and permissions across a Qlik Sense tenant.\n\nCreated by Daniel Pilla, Master Principal Analytics Platform Architect, Qlik\n\n{v2.2.0}",
+  "description": "The Access Evaluator provides analysis of user roles, space access and role permissions across a Qlik Cloud tenant.\n\nAvailable at https://github.com/qlik-oss/qlik-cloud-access-evaluator\n\n{v2.2.0}",
   "qUsage": "ANALYTICS",
   "published": false,
   "hassectionaccess": false
